@@ -1,0 +1,24 @@
+{
+  "azureDevOps": {
+    "organizationUrl": "https://dev.azure.com/[org]",
+    "projectName": "",
+    "pat": ""
+  },
+  "environmentNames": [
+    "env-1",
+    "env-2",
+    "env-3"
+  ],
+  "dateRange": {
+    "startDate": "2025-11-01T00:00:00",
+    "endDate": "2025-11-30T23:59:59"
+  },
+  "filters": {
+    "excludeStatuses": ["skipped", "canceled", "failed"]
+  },
+  "output": {
+    "excelOutputPath": "Path\\env-deployment-tracker.xlsx"
+  },
+  "consolidatedProgressMode": true
+
+}
